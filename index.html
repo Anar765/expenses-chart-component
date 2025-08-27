@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./sass/style.css">
+  <title>Frontend Mentor | Expenses chart component</title>
+</head>
+
+<body>
+
+  <main>
+    <div class="balance">
+      <div class="text">
+        <p>My Balance</p>
+        <span id="balance">$0.00</span>
+      </div>
+      <img src="./images/logo.svg" alt="Logo of Company(Two circles one of them with white border and another is full black color)">
+    </div>
+    <div class="chart">
+      <h3>Spending - Last 7 Days</h3>
+      <canvas id="amountChart"></canvas>
+      <hr>
+
+      <div class="total">
+        <div class="this_month">
+          <p>Total this month</p>
+          <span id="thisMonthAmount">$0.0</span>
+        </div>
+        <div class="last_month">
+          <span id="percentage">+0.0%</span>
+          <p>from last month</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module">
+    import { CountUp } from "https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.min.js";
+
+    const countUpBalance = new CountUp('balance', 921.48, {
+      prefix: '$',
+      decimalPlaces: 2,
+      duration: 3,
+      useEasing: true,
+      easingFn: null
+    });
+    countUpBalance.start();
+
+    const countUpTotal = new CountUp('thisMonthAmount', 478.33, {
+      prefix: '$',
+      decimalPlaces: 2,
+      duration: 3,
+      useEasing: true,
+      easingFn: null
+    });
+    countUpTotal.start();
+
+    const countUpPercentage = new CountUp('percentage', 2.4, {
+      prefix: '+',
+      suffix: '%',
+      decimalPlaces: 1,
+      duration: 5,
+      useEasing: true,
+      easingFn: null
+    });
+    countUpPercentage.start();
+
+
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
