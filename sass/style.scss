@@ -37,7 +37,7 @@ main {
     flex-direction: column;
     gap: 1rem;
     width: 90%;
-    max-width: 25rem;
+    max-width: 30rem;
 
     .balance {
         display: flex;
@@ -106,4 +106,17 @@ main {
 
 @media screen and (min-width: 768px) {
 
+    .balance {
+        border-radius: 1rem;
+        padding: 2rem;
+    }
+
+    .chart {
+        border-radius: 1rem;
+        padding: 2rem;
+
+        h3 {
+            font-size: 1.5rem;
+        }
+    }
 }

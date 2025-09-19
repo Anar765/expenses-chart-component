@@ -78,7 +78,9 @@ document.addEventListener("DOMContentLoaded", async () => {
             scales: {
                 x: {
                     grid: {
-                        drawBorder: false,
+                        display: false,
+                    },
+                    border: {
                         display: false
                     }
                 },
@@ -88,10 +90,9 @@ document.addEventListener("DOMContentLoaded", async () => {
                         drawBorder: false,
                         display: false
                     },
-                    suggestedMax: 60
+                    suggestedMax: 70
                 },
             },
         },
     });
-
 });
